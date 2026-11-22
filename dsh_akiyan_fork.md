@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`307e03b521debdbcd8e6a8c5dfe31d24dde9f8a9`）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`2ebcb06b922a3021a15e6a72706cf4c00c021772`）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -65,7 +65,8 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 ## 検証と運用
 
 - [次のメッセージの候補と検証記録](releases/2026-11-22.md)
-- [時雨堂への直近の追随と標準認証の検証記録](releases/2026-11-21.md)
+- [時雨堂への直近の追随と認証更新の検証記録](releases/2026-11-22-upstream.md)
+- [標準認証への移行記録](releases/2026-11-21.md)
 - [Exa の設定](docs/exa-search.md)
 - [接続手順](docs/sign-in-with-chatgpt.md)、[上流追従とコミット形式](docs/upstream-sync.md)、[復旧](docs/recovery.md)
 - [認証・設定 UI の検証記録](releases/2026-11-12.md)、[プロンプト履歴の検証記録](releases/2026-11-13.md)、[さくらのAI Engine の検証記録](releases/2026-11-19.md)
