@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`2ebcb06b922a3021a15e6a72706cf4c00c021772`）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`910e68d8c187f445d6f42d365a578b3bf336d0ed`）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -20,6 +20,8 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 ### 1. 入力欄のプロンプト履歴
 
 `packages/client/ui-conversation/src/client/input`
+
+上流の履歴機構を使う。akiyan では編集中の下書きがある場合も履歴をたどれ、読み込み済み範囲より古い履歴も取得できる。空白のみの入力や連続する同一入力はスキップし、履歴の挿入は取り消せる。
 
 - 入力欄の最初の可視行で ↑ を押すと、同じチャットの過去の人工プロンプトを新しい順に呼び出す。自動入力や文字のないメッセージは対象外
 - 最後の可視行で ↓ を押すと新しい履歴へ進み、最新の次で呼び出し前の入力に戻る
@@ -65,7 +67,8 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 ## 検証と運用
 
 - [次のメッセージの候補と検証記録](releases/2026-11-22.md)
-- [時雨堂への直近の追随と認証更新の検証記録](releases/2026-11-22-upstream.md)
+- [時雨堂への直近の追随と実行要件](releases/2026-11-23-upstream.md)
+- [標準 OAuth 更新の検証記録](releases/2026-11-22-upstream.md)
 - [標準認証への移行記録](releases/2026-11-21.md)
 - [Exa の設定](docs/exa-search.md)
 - [接続手順](docs/sign-in-with-chatgpt.md)、[上流追従とコミット形式](docs/upstream-sync.md)、[復旧](docs/recovery.md)
