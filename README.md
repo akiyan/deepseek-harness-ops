@@ -23,6 +23,7 @@ pnpm dsh web --no-open
 - [公開前の確認記録](docs/public-readiness.md)
 - [ChatGPT の接続](docs/sign-in-with-chatgpt.md)
 - [Exa 検索の設定](docs/exa-search.md)
+- [Web プッシュ通知向けの HTTPS 設定](docs/web-push-https.md)
 - [上流追従](docs/upstream-sync.md)
 - [復旧](docs/recovery.md)
 - [初回実装の検証記録](releases/2026-11-12.md)
