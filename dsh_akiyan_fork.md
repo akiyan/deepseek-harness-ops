@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`910e68d8c187f445d6f42d365a578b3bf336d0ed`）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`75539d934ed5330a946b964264b77f323f5f5695`、0.2.3-alpha.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -59,7 +59,7 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 
 `packages/api/session-controller`、`packages/client/ui-conversation`
 
-- 通常の回答が終わると、空のメイン入力欄に次のメッセージの候補を薄い文字で1件表示する。Tab または「挿入」で下書きに入るだけで、送信はしない。
+- 通常セッションの回答が終わると、空のメイン入力欄に次のメッセージの候補を薄い文字で1件表示する。サイドセッションでは生成しない。Tab または「挿入」で下書きに入るだけで、送信はしない。
 - 採用した下書きを全消去するか取り消すと、同じ候補を追加のモデル呼び出しなしで再表示する。表示中の Esc でそのターンの候補を消せる。`/` と `@` の補完、日本語変換中のキー操作、候補がない場合の Tab によるフォーカス移動は従来どおり。
 - **プラグイン → akiyan組み込みプラグイン設定 → 次のメッセージを提案** の「候補を表示」で切り替える。初期値はオン。「一般」にあった設定と保存先が同じなので、保存済みのオン・オフは引き継がれる。
 - 候補生成は直近のやり取りの短い抜粋を、回答と同じモデル提供元への追加リクエストで送る。候補の生成を止めるにはスイッチをオフにする。
@@ -75,7 +75,8 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 - [セッションのプッシュ通知の初回検証記録](releases/2026-11-26-web-push.md)
 
 - [次のメッセージの候補と検証記録](releases/2026-11-22.md)
-- [時雨堂への直近の追随と実行要件](releases/2026-11-23-upstream.md)
+- [時雨堂 0.2.3-alpha.3 への追随と検証](releases/2026-11-30-upstream.md)
+- [時雨堂 0.2.3-alpha.2 への追随と実行要件](releases/2026-11-23-upstream.md)
 - [標準 OAuth 更新の検証記録](releases/2026-11-22-upstream.md)
 - [標準認証への移行記録](releases/2026-11-21.md)
 - [Exa の設定](docs/exa-search.md)
