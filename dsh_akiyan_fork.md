@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`75539d934ed5330a946b964264b77f323f5f5695`、0.2.3-alpha.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`2182ab98aacc196f578f25cd0dfb58bdcfe9adf5`、0.2.3-alpha.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -69,8 +69,16 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 - [本体 fork 配下の Web Push バンドル](https://github.com/akiyan/deepseek-harness/tree/akiyan/plugins/session-web-push)を導入すると、ベルの付いた「セッションのプッシュ通知」が **プラグイン → akiyan 組み込みプラグイン設定** に1件だけ表示される。本体機能のオン・オフとブラウザごとの通知設定はこの項目で扱う。プラグインを無効にしても項目は残り、そこから再有効化できる。
 - 完了と要対応を個別に切り替えられ、セッションの「通知」タブで既定値を上書きできる。HTTP で開いた場合は通知の操作欄に代えて HTTPS 接続の案内を表示する。[HTTPS と通知設定の手順](docs/web-push-https.md)を参照する。
 
+### 6. スマホの改行キー
+
+`packages/client/ui-conversation`
+
+- スマホ・タブレットと認識されたブラウザーでは、入力欄の改行キーは既定で改行し、メッセージを送信しない。送信ボタン、PC の Enter、明示的な Ctrl/Cmd+Enter は従来どおり。
+- **プラグイン → akiyan組み込みプラグイン設定 → スマホの改行キー** で「改行キーで送信」をオンにすると以前の動作に切り替えられる。選択は現在のブラウザーに保存し、他の端末やブラウザーとは共有しない。
+
 ## 検証と運用
 
+- [スマホの改行キー設定と検証](releases/2026-12-06-mobile-enter.md)
 - [Web Push バンドルの本体移管と検証](releases/2026-11-28-web-push-move.md)
 - [セッションのプッシュ通知の初回検証記録](releases/2026-11-26-web-push.md)
 
