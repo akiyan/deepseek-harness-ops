@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（`2182ab98aacc196f578f25cd0dfb58bdcfe9adf5`、0.2.3-alpha.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（[`5c31397a2c0b1d72b1fa792f862ad921c555027d`](https://github.com/shiguredo/deepseek-harness/commit/5c31397a2c0b1d72b1fa792f862ad921c555027d)、0.3.0-alpha.1）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -57,7 +57,7 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 
 ### 4. 次のメッセージの候補
 
-`packages/api/session-controller`、`packages/client/ui-conversation`
+`packages/api/session-controller`、`packages/core/session-store`、`packages/client/ui-conversation`
 
 - 通常セッションの回答が終わると、空のメイン入力欄に次のメッセージの候補を薄い文字で1件表示する。サイドセッションでは生成しない。Tab または「挿入」で下書きに入るだけで、送信はしない。
 - 採用した下書きを全消去するか取り消すと、同じ候補を追加のモデル呼び出しなしで再表示する。表示中の Esc でそのターンの候補を消せる。`/` と `@` の補完、日本語変換中のキー操作、候補がない場合の Tab によるフォーカス移動は従来どおり。
@@ -78,6 +78,7 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 
 ## 検証と運用
 
+- [時雨堂 0.3.0-alpha.1 への追随と検証](releases/2026-12-12-upstream.md)
 - [スマホの改行キー設定と検証](releases/2026-12-06-mobile-enter.md)
 - [Web Push バンドルの本体移管と検証](releases/2026-11-28-web-push-move.md)
 - [セッションのプッシュ通知の初回検証記録](releases/2026-11-26-web-push.md)
