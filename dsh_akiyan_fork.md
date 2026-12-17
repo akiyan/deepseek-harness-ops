@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（[`5c31397a2c0b1d72b1fa792f862ad921c555027d`](https://github.com/shiguredo/deepseek-harness/commit/5c31397a2c0b1d72b1fa792f862ad921c555027d)、0.3.0-alpha.1）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（[`35e5b3bb2f124ce10d4a353426c49afcacb374b0`](https://github.com/shiguredo/deepseek-harness/commit/35e5b3bb2f124ce10d4a353426c49afcacb374b0)、0.3.0-rc.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -78,6 +78,7 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 
 ## 検証と運用
 
+- [時雨堂 0.3.0-rc.3 への追随と検証](releases/2026-12-17-upstream.md)
 - [時雨堂 0.3.0-alpha.1 への追随と検証](releases/2026-12-12-upstream.md)
 - [スマホの改行キー設定と検証](releases/2026-12-06-mobile-enter.md)
 - [Web Push バンドルの本体移管と検証](releases/2026-11-28-web-push-move.md)
