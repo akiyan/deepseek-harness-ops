@@ -41,7 +41,7 @@ pnpm dsh web --no-open
 
 ## 検証
 
-現行版の重点コマンドと結果は[最新の時雨堂追随の検証記録](releases/2026-11-30-upstream.md)を参照する。標準認証への移行は[時雨堂への追随記録](releases/2026-11-21.md)を参照する。本体の keyless ブラウザーテストは検証専用の DSH_HOME と外部通信の置き換えを使用する。
+現行版の重点コマンドと結果は[最新の時雨堂追随の検証記録](releases/2026-12-20-upstream.md)を参照する。標準認証への移行は[時雨堂への追随記録](releases/2026-11-21.md)を参照する。本体の keyless ブラウザーテストは検証専用の DSH_HOME と外部通信の置き換えを使用する。
 
 運用リポジトリの `scripts/ui-smoke.mjs` と `scripts/pending-provider-smoke.mjs` は旧独自 `chatgpt` 画面用の履歴資料であり、現行版の検証には使わない。`npm run test:ui` も旧版専用。実アカウントへのログインやモデル呼び出しは利用者が行い、資格情報・認証 URL は記録しない。
 

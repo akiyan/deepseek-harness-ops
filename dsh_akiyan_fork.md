@@ -1,6 +1,6 @@
 # DeepSeek Harness akiyan fork 変更情報
 
-[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（[`35e5b3bb2f124ce10d4a353426c49afcacb374b0`](https://github.com/shiguredo/deepseek-harness/commit/35e5b3bb2f124ce10d4a353426c49afcacb374b0)、0.3.0-rc.3）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
+[shiguredo/shiguredo](https://github.com/shiguredo/deepseek-harness/tree/shiguredo)（[`407a82f9270eb3a51b7e64486c7ef7f4f64e95ac`](https://github.com/shiguredo/deepseek-harness/commit/407a82f9270eb3a51b7e64486c7ef7f4f64e95ac)、0.3.0-rc.4）を基礎にしています。[時雨堂 fork の変更情報](https://gist.github.com/voluntas/34ac1f8ced7052d69dc37f54fc57155c)に記載された変更を引き継ぎ、その上に以下の独自差分を1コミットで載せています。
 
 本体は [akiyan/deepseek-harness の akiyan ブランチ](https://github.com/akiyan/deepseek-harness/tree/akiyan)。コミットメッセージはこのページの URL のみとし、変更の説明と運用文書はこのリポジトリで管理します。
 
@@ -12,6 +12,8 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 - API キーは既存の `openai` で使う。API キー方式または `apiKeyEnv: OPENAI_API_KEY` を選び、追加の API キー専用プロバイダーは作らない
 - 上流にある `openai` の任意の ChatGPT 認証も改変しない。上記は本 fork の使い分け方針
 - 旧資格情報の自動変換・削除や会話ログの書き換えはしない。旧 `chatgpt` 利用者は再ログインし、セッションなどのプロバイダーを選び直す
+
+`packages/client/ui-settings-models-signin/package.json` と `pnpm-lock.yaml` には、既存のサインイン画面が型参照に使う `@deepseek-ai/dsh-client-ui-model-selection` と、生成コードが実行時に使う `zod` を明記した。認証処理や保存形式は変更していない。
 
 [接続・移行手順](docs/sign-in-with-chatgpt.md)を参照する。
 
@@ -78,6 +80,7 @@ ChatGPT 対応は時雨堂・pi-ai 標準の実装へ置き換えた。旧独自
 
 ## 検証と運用
 
+- [時雨堂 0.3.0-rc.4 への追随と検証](releases/2026-12-20-upstream.md)
 - [時雨堂 0.3.0-rc.3 への追随と検証](releases/2026-12-17-upstream.md)
 - [時雨堂 0.3.0-alpha.1 への追随と検証](releases/2026-12-12-upstream.md)
 - [スマホの改行キー設定と検証](releases/2026-12-06-mobile-enter.md)
