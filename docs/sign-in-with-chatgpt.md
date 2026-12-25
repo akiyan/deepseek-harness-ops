@@ -11,6 +11,10 @@
 
 追加の API キー専用プロバイダーは作らない。上流は `openai` 自体にも任意の ChatGPT ログインを提供するが、この fork の利用手順ではプラン利用を `openai-codex`、API キー利用を `openai` に分ける。`openai` に API キーの参照を明示すると、保存済み OAuth よりその参照が優先される。プラン利用を意図したセッションでは、モデルとともに `openai-codex` を選択する。
 
+## 保存済み OAuth の自動更新
+
+時雨堂版 0.4.0-alpha.1 では、`llm-pi-ai` が起動時と既定で5分ごとに、有効なルートで使う保存済みの OAuth 認証を確認する。通常は期限の1時間前から更新を試みる。初回確認時に残り4時間未満なら、その残り時間の4分の3が経過してから更新対象になる。停止中に失効した場合は起動時に更新を試みる。API キーや旧独自の `chatgpt` 資格情報を変換する機能ではない。バックグラウンドでの確認を止める場合は `llm-pi-ai` の `config.oauthRefresh.enabled` を `false` にする。[設定の定義](https://github.com/shiguredo/deepseek-harness/blob/9624644c79e99820db3cb42271193af5b196be90/packages/llm/llm-pi-ai/src/config.ts)を参照する。
+
 ## ChatGPT プランで接続する
 
 1. Settings → Models で `openai-codex`（表示名 `OpenAI (ChatGPT plan)`）を選び、ログインを開始する。
